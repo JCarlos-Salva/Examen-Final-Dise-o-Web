@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Sabor de los Andes</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header>
+<button class="btn-menu" onclick="mostrarMenu()">
+☰
+</button>
+
+<div id="menuMovil" class="menu-movil">
+
+    <a href="inicio.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="menu.html">Menú</a>
+    <a href="galeria.html">Galería</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="calendario.html">Calendario</a>
+
+</div>
+    <div class="logo-menu">
+        <a href="index.html"><img src="logo.png" alt="Logo" width="100px" height="100px" class="logo-nav"></a>
+    </div>
+    <section id="menus">
+        <div id="menuarriba">
+            <div class="box">
+                <tr>
+                    <td><label for="name">Usuario</label></td>
+                    <td><input type="text" id="name" placeholder="Usuario"></td>
+                    <td><label for="name">Contraseña</label></td>
+                    <td><input type="password" id="password" placeholder="Contraseña" ></td>
+                    <button id="botton" type="submit">Ingresar</button>
+                </tr> 
+                <div class="logooficial">
+                    <img src="logooficial.png" alt="" height="40px" width="120px">
+                </div>
+            </div>
+        </div>       
+        <div id="menuabajo">
+            <div class="caja">
+                <a href="inicio.html">Inicio</a>
+            </div>
+            <div class="caja">
+                <a href="nosotros.html">Nosotros</a>
+            </div>
+            <div class="caja">
+                <a href="menu.html">Menú</a>
+            </div>
+            <div class="caja">
+                <a href="galeria.html">Galeria</a>
+            </div>
+            <div class="caja">
+                <a href="reservas.html">Reservas</a>
+            </div>
+            <div class="caja">
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="caja">
+                <a href="calendario.html">Calendario</a>
+            </div>
+        </div>
+    </section>
+</header>
+<section class="banner-nosotros">
+    <h1>Sobre Nosotros</h1>
+    <p>
+        Una experiencia gastronómica inspirada en la riqueza culinaria del Perú.
+    </p>
+</section>
+<section class="historia">
+    <div class="historia-texto">
+        <h2>Nuestra Historia</h2>
+        <p>
+            Sabor de los Andes nació con el objetivo de compartir la auténtica
+            gastronomía peruana en un ambiente elegante y acogedor.
+            Cada plato es preparado con ingredientes frescos y recetas que
+            resaltan la tradición y creatividad de nuestra cocina.
+        </p>
+    </div>
+    <div class="historia-img">
+        <img src="portada1.jpeg">
+    </div>
+</section>
+<section class="mision-vision">
+    <div class="cajanostros">
+        <h2>Misión</h2>
+        <p>
+            Brindar experiencias gastronómicas memorables a través de la
+            excelencia culinaria y un servicio de calidad.
+        </p>
+    </div>
+    <div class="cajanostros">
+        <h2>Visión</h2>
+        <p>
+            Ser un referente de la gastronomía peruana moderna a nivel nacional.
+        </p>
+    </div>
+</section>
+<section class="valores">
+    <h2>Nuestros Valores</h2>
+    <div class="valores-grid">
+        <div class="valor">
+            <h3>Calidad</h3>
+            <p>Ingredientes frescos y seleccionados.</p>
+        </div>
+        <div class="valor">
+            <h3>Pasión</h3>
+            <p>Amor por la cocina peruana.</p>
+        </div>
+        <div class="valor">
+            <h3>Innovación</h3>
+            <p>Creatividad en cada plato.</p>
+        </div>
+        <div class="valor">
+            <h3>Compromiso</h3>
+            <p>La satisfacción del cliente es nuestra prioridad.</p>
+        </div>
+    </div>
+</section>
+<section class="equipo">
+    <h2>Nuestro Equipo</h2>
+    <div class="tarjetas-equipo">
+        <div class="chef-card">
+            <img src="chef1.png">
+            <h3>Chef Ejecutivo</h3>
+        </div>
+        <div class="chef-card">
+            <img src="chef2.jpg">
+            <h3>Sous Chef</h3>
+        </div>
+        <div class="chef-card">
+            <img src="chef3.jpg">
+            <h3>Chef de Pastelería</h3>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>© 2026 Sabor de los Andes</p>
+    <p>Reservas: +51 946 546 349</p>
+    <div class="redes">
+            <a href="https://facebook.com" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/51946546349" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+    </div>
+</footer>
+<script>
+
+function mostrarMenu(){
+
+    let menu = document.getElementById("menuMovil");
+
+    if(menu.style.display === "block"){
+
+        menu.style.display = "none";
+
+    }else{
+
+        menu.style.display = "block";
+
+    }
+
+}
+
+</script>
+</body>
+</html>

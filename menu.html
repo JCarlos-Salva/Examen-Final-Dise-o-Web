@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Sabor de los Andes</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header>
+<button class="btn-menu" onclick="mostrarMenu()">
+☰
+</button>
+
+<div id="menuMovil" class="menu-movil">
+
+    <a href="inicio.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="menu.html">Menú</a>
+    <a href="galeria.html">Galería</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="calendario.html">Calendario</a>
+
+</div>
+    <div class="logo-menu">
+        <a href="index.html"><img src="logo.png" alt="Logo" width="100px" height="100px" class="logo-nav"></a>
+    </div>
+    <section id="menus">
+        <div id="menuarriba">
+            <div class="box">
+                <tr>
+                    <td><label for="name">Usuario</label></td>
+                    <td><input type="text" id="name" placeholder="Usuario"></td>
+                    <td><label for="name">Contraseña</label></td>
+                    <td><input type="password" id="password" placeholder="Contraseña" ></td>
+                    <button id="botton" type="submit">Ingresar</button>
+                </tr> 
+                <div class="logooficial">
+                    <img src="logooficial.png" alt="" height="40px" width="120px">
+                </div>
+            </div>
+        </div>       
+        <div id="menuabajo">
+            <div class="caja">
+                <a href="inicio.html">Inicio</a>
+            </div>
+            <div class="caja">
+                <a href="nosotros.html">Nosotros</a>
+            </div>
+            <div class="caja">
+                <a href="menu.html">Menú</a>
+            </div>
+            <div class="caja">
+                <a href="galeria.html">Galeria</a>
+            </div>
+            <div class="caja">
+                <a href="reservas.html">Reservas</a>
+            </div>
+            <div class="caja">
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="caja">
+                <a href="calendario.html">Calendario</a>
+            </div>
+        </div>
+    </section>
+</header>
+
+<section class="banner-menu">
+    <h1>Nuestro Menú</h1>
+    <p>
+        Descubre los sabores más representativos de nuestra cocina.
+    </p>
+</section>
+
+<section class="destacados">
+    <h2>Platos Destacados</h2>
+    <div class="cards-menu">
+        <div class="card-menu">
+            <img src="plato1.png">
+            <h3>Ceviche Clásico</h3>
+            <p>Pescado fresco marinado en limón peruano.</p>
+        </div>
+        <div class="card-menu">
+            <img src="plato2.png">
+            <h3>Lomo Saltado</h3>
+            <p>Salteado al wok con papas fritas y arroz.</p>
+        </div>
+        <div class="card-menu">
+            <img src="plato3.png">
+            <h3>Ají de Gallina</h3>
+            <p>Tradicional receta peruana.</p>
+        </div>
+    </div>
+</section>
+<section class="tabla-menu">
+    <h2>Carta Completa</h2>
+    <table>
+        <tr>
+            <th>Plato</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+        </tr>
+        <tr>
+            <td>Ceviche Clásico</td>
+            <td>Entrada</td>
+            <td>S/ 38</td>
+        </tr>
+        <tr>
+            <td>Causa Limeña</td>
+            <td>Entrada</td>
+            <td>S/ 25</td>
+        </tr>
+        <tr>
+            <td>Lomo Saltado</td>
+            <td>Fondo</td>
+            <td>S/ 42</td>
+        </tr>
+        <tr>
+            <td>Ají de Gallina</td>
+            <td>Fondo</td>
+            <td>S/ 36</td>
+        </tr>
+        <tr>
+            <td>Suspiro Limeño</td>
+            <td>Postre</td>
+            <td>S/ 18</td>
+        </tr>
+        <tr>
+            <td>Chicha Morada</td>
+            <td>Bebida</td>
+            <td>S/ 12</td>
+        </tr>
+    </table>
+</section>
+<footer>
+    <p>© 2026 Sabor de los Andes</p>
+    <p>Reservas: +51 946 546 349</p>
+    <div class="redes">
+            <a href="https://facebook.com" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/51946546349" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+    </div>
+</footer>
+<script>
+
+function mostrarMenu(){
+
+    let menu = document.getElementById("menuMovil");
+
+    if(menu.style.display === "block"){
+
+        menu.style.display = "none";
+
+    }else{
+
+        menu.style.display = "block";
+
+    }
+
+}
+
+</script>
+</body>
+</html>

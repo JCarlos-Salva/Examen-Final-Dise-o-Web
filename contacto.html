@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Sabor de los Andes</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header>
+<button class="btn-menu" onclick="mostrarMenu()">
+☰
+</button>
+
+<div id="menuMovil" class="menu-movil">
+
+    <a href="inicio.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="menu.html">Menú</a>
+    <a href="galeria.html">Galería</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="calendario.html">Calendario</a>
+
+</div>
+    <div class="logo-menu">
+        <a href="index.html"><img src="logo.png" alt="Logo" width="100px" height="100px" class="logo-nav"></a>
+    </div>
+    <section id="menus">
+        <div id="menuarriba">
+            <div class="box">
+                <tr>
+                    <td><label for="name">Usuario</label></td>
+                    <td><input type="text" id="name" placeholder="Usuario"></td>
+                    <td><label for="name">Contraseña</label></td>
+                    <td><input type="password" id="password" placeholder="Contraseña" ></td>
+                    <button id="botton" type="submit">Ingresar</button>
+                </tr> 
+                <div class="logooficial">
+                    <img src="logooficial.png" alt="" height="40px" width="120px">
+                </div>
+            </div>
+        </div>       
+        <div id="menuabajo">
+            <div class="caja">
+                <a href="inicio.html">Inicio</a>
+            </div>
+            <div class="caja">
+                <a href="nosotros.html">Nosotros</a>
+            </div>
+            <div class="caja">
+                <a href="menu.html">Menú</a>
+            </div>
+            <div class="caja">
+                <a href="galeria.html">Galeria</a>
+            </div>
+            <div class="caja">
+                <a href="reservas.html">Reservas</a>
+            </div>
+            <div class="caja">
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="caja">
+                <a href="calendario.html">Calendario</a>
+            </div>
+        </div>
+    </section>
+</header>
+
+<section class="banner-contacto">
+
+    <h1>Contáctanos</h1>
+
+    <p>
+        Estamos listos para atenderte y responder tus consultas.
+    </p>
+
+</section>
+
+<section class="contacto-container">
+
+    <div class="info-contacto">
+        <h2>Información</h2>
+        <p><strong>📍 Dirección:</strong> Av.Pedro de Osma 301, Barranco</p>
+        <p><strong>📞 Teléfono:</strong> +51 946 546 349</p>
+        <p><strong>✉️ Correo:</strong> contacto@sabordelosandes.com</p>
+        <p><strong>🕒 Horario:</strong> Lunes a Domingo</p>
+        <p>12:00 PM - 12:00 PM</p>
+        <h3>Redes Sociales</h3>
+        <div class="redes">
+            <a href="https://facebook.com" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/51946546349" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="formulario-contacto">
+        <h2>Envíanos un Mensaje</h2>
+        <form>
+            <fieldset>
+                <legend>DATOS</legend>
+                <table>
+                    <tr>
+                        <td><label for="name">Nombre</label></td>
+                        <td class="fila2" colspan="3"><input type="text" id="name" class="cajain" placeholder="Nombre del Cliente"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="name">Apellido</label></td>
+                        <td class="fila2" colspan="3"><input type="text" id="apellido" class="cajain" placeholder="Apellido del Cliente"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="name">Email</label></td>
+                        <td class="fila2" colspan="3"><input type="email" id="email" class="cajain" placeholder="Email del Cliente"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="name">Direccion</label></td>
+                        <td class="fila2" colspan="3"><input type="text" id="direccion" class="cajain" placeholder="Direccion del Cliente"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="name">Asunto</label></td>
+                        <td class="fila2" colspan="3"><input type="text" id="asunto" class="cajain" placeholder="Asunto"></td>
+                    </tr>
+                        <td><label for="name">Mensaje</label></td>
+                        <td class="fila2" colspan="3"><input textarea rows="6" required placeholder="Mensaje"></textarea></td><br><br>
+
+                    <tr>
+
+                    </tr>
+                </table>
+                </legend>
+            </fieldset> 
+        </form>
+        <button type="submit">Enviar Mensaje</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sabor de los Andes</p>
+    <p>Reservas: +51 946 546 349</p>
+    <div class="redes">
+            <a href="https://facebook.com" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/51946546349" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+    </div>
+</footer>
+<script>
+
+function mostrarMenu(){
+
+    let menu = document.getElementById("menuMovil");
+
+    if(menu.style.display === "block"){
+
+        menu.style.display = "none";
+
+    }else{
+
+        menu.style.display = "block";
+
+    }
+
+}
+
+</script>
+</body>
+</html>
